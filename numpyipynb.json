@@ -1,0 +1,359 @@
+{
+  "metadata": {
+    "kernelspec": {
+      "name": "xpython",
+      "display_name": "Python 3.13 (XPython)",
+      "language": "python"
+    },
+    "language_info": {
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "version": "3.13.1"
+    }
+  },
+  "nbformat_minor": 5,
+  "nbformat": 4,
+  "cells": [
+    {
+      "id": "73975180-9eb7-4d9f-978f-b7de3816aa67",
+      "cell_type": "code",
+      "source": "#numpy\n",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": 1
+    },
+    {
+      "id": "fe429e14-1f64-4589-8cb3-ad764c039560",
+      "cell_type": "code",
+      "source": "import numpy as np\n",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": 2
+    },
+    {
+      "id": "1b6a4a6a-2c31-430f-9efd-c1e236234797",
+      "cell_type": "code",
+      "source": "##creating a numpy array",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": 3
+    },
+    {
+      "id": "b0cc9cf5-654a-469e-ad03-1078406000c3",
+      "cell_type": "code",
+      "source": "list1=[1,2,3,4,5,6]\narr1=np.array(list1)\nlist2=[6,5,4,3,2,1]\narr2=np.array(list2)\nprint(list1+list2)\nprint(arr1)\nprint(arr2)\nprint(\"addition:\",arr1+arr2)\nprint(\"subtraction:\",arr1-arr2)\nprint(\"multiplcation:\",arr1*arr2)\nprint(\"division:\",arr1/arr2)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "[1, 2, 3, 4, 5, 6, 6, 5, 4, 3, 2, 1]\n[1 2 3 4 5 6]\n[6 5 4 3 2 1]\naddition: [7 7 7 7 7 7]\nsubtraction: [-5 -3 -1  1  3  5]\nmultiplcation: [ 6 10 12 12 10  6]\ndivision: [0.16666667 0.4        0.75       1.33333333 2.5        6.        ]\n"
+        }
+      ],
+      "execution_count": 9
+    },
+    {
+      "id": "0823e14b-52c6-405f-86e3-828143e70779",
+      "cell_type": "code",
+      "source": "len(arr1)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 10,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "6"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 10
+    },
+    {
+      "id": "b8493603-b5a1-4c90-b61f-146d1d95564d",
+      "cell_type": "code",
+      "source": "list1=[[1,2],[6,5]]\narr1=np.array(list1)\nprint(np.shape(arr1))\nbrr1=np.transpose(arr1)\nprint(brr1)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "(2, 2)\n[[1 6]\n [2 5]]\n"
+        }
+      ],
+      "execution_count": 13
+    },
+    {
+      "id": "c06fb455-f72b-4d0e-b15c-8db95bca050c",
+      "cell_type": "code",
+      "source": "list1=[1,2,3,4,5,6]\narr1=np.array(list1)\nlist2=[6,5,4,3,2,1]\narr2=np.array(list2)\nprint(\"Mean: \",np.mean(arr1))",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Mean:  3.5\n"
+        }
+      ],
+      "execution_count": 14
+    },
+    {
+      "id": "96a2169d-0a06-4ebc-8b5e-29cb801e6bf2",
+      "cell_type": "code",
+      "source": "list1=[[1, 2, 3, 4, 5, 6],[ 6, 5, 4, 3, 2, 1]]\narr1=np.array(list1)\nprint(arr1)\nprint(\"column mean\")\nprint(np.mean(arr1,axis=0))\nprint(\"row mean\")\nprint(np.mean(arr1,axis=1))\n\n",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "[[1 2 3 4 5 6]\n [6 5 4 3 2 1]]\ncolumn mean\n[3.5 3.5 3.5 3.5 3.5 3.5]\nrow mean\n[3.5 3.5]\n"
+        }
+      ],
+      "execution_count": 16
+    },
+    {
+      "id": "aa95fa14-b9da-4bbd-bc84-f95ec7f6b668",
+      "cell_type": "code",
+      "source": "list1=[[1, 2, 3, 4, 5, 6],[ 6, 5, 4, 3, 2, 1]]\narr1=np.array(list1)\nprint(arr1)\nprint(\"column std\")\nprint(np.std(arr1))\nprint(\"row std\")\nprint(np.std(arr1))",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "[[1 2 3 4 5 6]\n [6 5 4 3 2 1]]\ncolumn std\n1.707825127659933\nrow std\n1.707825127659933\n"
+        }
+      ],
+      "execution_count": 25
+    },
+    {
+      "id": "4f324393-e84d-49fd-99b7-1f139e215d07",
+      "cell_type": "code",
+      "source": "list1=[1,2,-3,4,-6]\narr1=np.array(list1)\nbrr1=np.abs(arr1)\nprint(np.mean(brr1))",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "3.2\n"
+        }
+      ],
+      "execution_count": 24
+    },
+    {
+      "id": "cd990033-bfd5-419d-83de-b862d302693a",
+      "cell_type": "code",
+      "source": "list1=[\n    [1,2,3],\n    [4,5,6]\n]\nlist2=[\n    [11,22,33],\n    [44,55,66]\n]\nmat1=np.array(list1)\nmat2=np.array(list2)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": 27
+    },
+    {
+      "id": "c6379bff-e530-4f3e-8f71-f14eaee43ec6",
+      "cell_type": "code",
+      "source": "mat1+mat2",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 28,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "array([[12, 24, 36],\n       [48, 60, 72]])"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 28
+    },
+    {
+      "id": "0c4459d8-3e56-479e-983b-5cecd9c94827",
+      "cell_type": "code",
+      "source": "np.multiply(mat1,mat2)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 29,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "array([[ 11,  44,  99],\n       [176, 275, 396]])"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 29
+    },
+    {
+      "id": "ffca59a3-cee9-4906-be10-f3905819131b",
+      "cell_type": "code",
+      "source": "np.sqrt(mat1)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 30,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "array([[1.        , 1.41421356, 1.73205081],\n       [2.        , 2.23606798, 2.44948974]])"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 30
+    },
+    {
+      "id": "79ddab53-b13c-477b-ac4f-908872bb17d9",
+      "cell_type": "code",
+      "source": "np.sin(mat1)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 31,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "array([[ 0.84147098,  0.90929743,  0.14112001],\n       [-0.7568025 , -0.95892427, -0.2794155 ]])"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 31
+    },
+    {
+      "id": "7ca72cf0-4fb6-4ed5-bcc6-e02fedbed00c",
+      "cell_type": "code",
+      "source": "mat1\n",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 32,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "array([[1, 2, 3],\n       [4, 5, 6]])"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 32
+    },
+    {
+      "id": "63af6616-73e4-42c7-a63d-5f5eb310a546",
+      "cell_type": "code",
+      "source": "mat1>3",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 35,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "array([[False, False, False],\n       [ True,  True,  True]])"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 35
+    },
+    {
+      "id": "1d42812f-025e-4869-ac33-214fc3393cd7",
+      "cell_type": "code",
+      "source": "mat1[mat1>3]",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 38,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "array([4, 5, 6])"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 38
+    },
+    {
+      "id": "6cbf57c3-ec4b-4b5f-a4e6-5d67c272d179",
+      "cell_type": "code",
+      "source": "print(mat1)\nprint(\"minimum from all element :\",mat1.min())\nprint(\"minimum in row :\",mat1.min(axis=0))\nprint(\"minimum in column :\",mat1.min(axis=1))",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "[[1 2 3]\n [4 5 6]]\nminimum from all element : 1\nminimum in row : [1 2 3]\nminimum in column : [1 4]\n"
+        }
+      ],
+      "execution_count": 42
+    },
+    {
+      "id": "31465bff-dd74-4b50-8ea9-cc383caa6f6f",
+      "cell_type": "code",
+      "source": "print(mat1)\nprint(\"maximum from all element :\",mat1.max())\nprint(\"maximum in row :\",mat1.max(axis=0))\nprint(\"maximum in column :\",mat1.max(axis=1))",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "[[1 2 3]\n [4 5 6]]\nmaximum from all element : 6\nmaximum in row : [4 5 6]\nmaximum in column : [3 6]\n"
+        }
+      ],
+      "execution_count": 43
+    },
+    {
+      "id": "ccae3ada-2b66-42c9-940e-62723f5d704d",
+      "cell_type": "code",
+      "source": "np.shape",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "42df8c9c-3c96-45ec-aa46-15e60d7038eb",
+      "cell_type": "code",
+      "source": "np.shape",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    }
+  ]
+}
